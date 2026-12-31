@@ -31,7 +31,7 @@ export default function Home() {
   const actions = (
     <div className="actions">
       <a className="button primary" href="#featured">View findings</a>
-      {hasCv && <a className="button" href="/cv.pdf" download>Download CV</a>}
+      {hasCv && <a className="button" href="/cv.pdf" download="CV_M_Alif_Rinaldi.pdf">Download CV</a>}
     </div>
   );
 
@@ -66,7 +66,7 @@ export default function Home() {
             <a href={`mailto:${email}`}>{email}</a>
             <CopyEmail email={email} />
             <a href="https://linkedin.com/in/m-alif-rinaldi-a34402322" target="_blank" rel="noreferrer">LinkedIn</a>
-            {hasCv && <a href="/cv.pdf" download>Download CV</a>}
+            {hasCv && <a href="/cv.pdf" download="CV_M_Alif_Rinaldi.pdf">Download CV</a>}
           </div>
         </div>
       </footer>
